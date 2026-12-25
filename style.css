@@ -35,14 +35,19 @@ img {
   width: 420px;
 }
 
-.intro-1:not([hidden]),
-.intro-2:not([hidden]) {
+.intro:not([hidden]) {
   background: white;
+  border-bottom: 12px solid;
+  border-image: linear-gradient(to right, #8e0413, #cb0b0a, #004733, #568d66) 1;
   inset: 0;
   align-items: center;
   justify-content: center;
   display: flex;
   position: fixed;
+}
+
+.intro > h1 {
+  transform: translateY(-12px);
 }
 
 .continue,
@@ -52,6 +57,8 @@ img {
 }
 
 .gifting {
+  --snow-height: clamp(120px, 20vw, 320px);
+
   position: fixed;
   inset: 0;
   background: linear-gradient(180deg, #0f1627 0%, #203243 50%, #2c5364 100%);
@@ -103,8 +110,6 @@ img {
 }
 
 .snow-ground {
-  --snow-height: clamp(120px, 20vw, 320px);
-
   position: absolute;
   bottom: 0;
   left: 0;
@@ -126,7 +131,7 @@ img {
 }
 
 .gifts {
-  bottom: 10rem;
+  bottom: calc(var(--snow-height) / 2);
   display: flex;
   flex-direction: row;
   gap: 72px;
@@ -187,7 +192,7 @@ img {
 .gift-1 {
   --ribbon-color: #59C3C3;
   transform: rotate(-3deg);
-  margin-top: 24px;
+  margin-top: calc(var(--snow-height) * 0.075);
 }
 
 .gift-2 {
@@ -199,7 +204,7 @@ img {
   --ribbon-color: #286b39;
   background: #53b46d;
   transform: rotate(4deg);
-  margin-top: 16px;
+  margin-top: calc(var(--snow-height) * 0.05);
 }
 
 .gift-lid {

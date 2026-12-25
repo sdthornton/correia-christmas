@@ -9,6 +9,7 @@ async function advanceScene(current, next) {
   if (nextButton) nextButton.focus();
 }
 
+const intro = document.querySelector('.intro');
 const intro1 = document.querySelector('.intro-1');
 const intro2 = document.querySelector('.intro-2');
 const gifting = document.querySelector('.gifting');
@@ -18,7 +19,7 @@ document.querySelector('.continue').addEventListener('click', () => {
 });
 
 document.querySelector('.start-gifting').addEventListener('click', () => {
-  advanceScene(intro2, gifting);
+  advanceScene(intro, gifting);
 });
 
 const outro = document.querySelector('.outro');
