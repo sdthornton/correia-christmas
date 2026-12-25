@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main>
+      <div class="intro-1">
+        <h1>
+          Uh oh&hellip; Someone left your Christmas present out in the snow!
+          <button class="continue" aria-label="Continue">&rarr;</button>
+        </h1>
+      </div>
+
+      <div class="intro-2" hidden>
+        <h1>
+          Do you dare brave the cold and go retrieve them?
+          <button class="start-gifting">Head Outside &rarr;</button>
+        </h1>
+      </div>
+
+      <div class="gifting" hidden>
+        <div class="snowflakes" aria-hidden="true">
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+          <div class="snowflake">
+            <div class="inner">❅</div>
+          </div>
+        </div>
+    
+        <div class="snow-ground" aria-hidden="true">
+        <svg
+          viewBox="0 0 1200 180"
+          preserveAspectRatio="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="snow-base" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#D5E4F4" />
+            </linearGradient>
+      
+            <linearGradient id="snow-front" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F8FCFF" />
+              <stop offset="100%" stop-color="#E7EFF9" />
+            </linearGradient>
+          </defs>
+      
+          <!-- Distant snowbank -->
+          <path
+            fill="#AFC6E1"
+            d="M0 42
+               C100 43 153 3 275 18
+               S450 44 565 34
+               S742 2 870 20
+               S1070 53 1200 26
+               L1200 180 L0 180 Z"
+          />
+      
+          <!-- Main snowbank -->
+          <path
+            fill="url(#snow-base)"
+            d="M0 62
+               C125 64 187 31 310 42
+               S491 59 600 43
+               S780 22 909 45
+               S1100 70 1200 48
+               L1200 180 L0 180 Z"
+          />
+      
+          <!-- Foreground snowbank -->
+          <path
+            fill="url(#snow-front)"
+            d="M0 108
+               C138 70 247 79 365 104
+               S550 120 685 89
+               S919 69 1040 94
+               S1150 100 1200 87
+               L1200 180 L0 180 Z"
+          />
+      
+          <!-- Subtle snowdrift details -->
+          <g fill="#CADBED" opacity=".6">
+            <path
+              d="M90 133
+                 C147 117 210 117 270 134
+                 C205 126 151 127 90 133 Z"
+            />
+            <path
+              d="M800 120
+                 C850 106 900 110 946 124
+                 C891 116 848 116 800 120 Z"
+            />
+            <path
+              d="M470 159
+                 C530 144 596 145 647 155
+                 C590 152 529 151 470 159 Z"
+            />
+          </g>
+        </svg>
+      </div>
+        
+        <div class="gifts">
+          <button class="gift gift-1" aria-label="Open blue present" aria-controls="gift-1-modal">
+            <span class="ribbon ribbon-x"></span>
+            <span class="ribbon ribbon-y"></span>
+            <span class="gift-lid">
+              <span class="ribbon ribbon-lid"></span>
+              <span class="bow"></span>
+            </span>
+          </button>
+          <button class="gift gift-2" aria-label="Open red present" aria-controls="gift-2-modal">
+            <span class="ribbon ribbon-x"></span>
+            <span class="ribbon ribbon-y"></span>
+            <span class="gift-lid">
+              <span class="ribbon ribbon-lid"></span>
+              <span class="bow"></span>
+            </span>
+          </button>
+          <button class="gift gift-3" aria-label="Open green present" aria-controls="gift-3-modal">
+            <span class="ribbon ribbon-x"></span>
+            <span class="ribbon ribbon-y"></span>
+            <span class="gift-lid">
+              <span class="ribbon ribbon-lid"></span>
+              <span class="bow"></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="modals">
+          <dialog class="gift-modal gift-1-modal" id="gift-1-modal" aria-labelledby="gift-1-title">
+            <form method="dialog">
+              <button class="close-modal" aria-label="Close gift">&times;</button>
+              <p>Inside your gift you find...</p>
+              <h2 id="gift-1-title">Headbands for Glasses Wearers!</h2>
+              <img src="./headbands.jpg" width="420" height="344" alt="Headbands for glasses wearers">
+            </form>
+          </dialog>
+
+          <dialog class="gift-modal gift-2-modal" id="gift-2-modal" aria-labelledby="gift-2-title">
+            <form method="dialog">
+              <button class="close-modal" aria-label="Close gift">&times;</button>
+              <p>Inside your gift you find...</p>
+              <h2 id="gift-2-title">A Bagstellar Puffer Tote Bag!</h2>
+              <img src="./tote.jpg" width="420" height="500" alt="Bagstellar puffer tote bag">
+            </form>
+          </dialog>
+
+          <dialog class="gift-modal gift-3-modal" id="gift-3-modal" aria-labelledby="gift-3-title">
+            <form method="dialog">
+              <button class="close-modal" aria-label="Close gift">&times;</button>
+              <p>Inside your gift you find...</p>
+              <h2 id="gift-3-title">Palmer Arch Threader Earrings!</h2>
+              <img src="./earrings.jpg" width="420" height="280" alt="Palmer arch threader earrings">
+            </form>
+          </dialog>
+
+          <dialog class="outro" aria-labelledby="outro-title">
+            <form method="dialog">
+              <button class="close-modal" aria-label="Close message">&times;</button>
+              <h2 id="outro-title">You grabbed all the presents!</h2>
+              <p>And now, through the power of Christmas magic (and definitely not because I just delivered them there instead of to your parents’ house) all your gifts will be transported safely to your home address!</p>
+              <div>– Merry Christmas from Your Secret Santa</div>
+            </form>
+          </dialog>
+        </div>
+      </div>
+    </main>
+    
+    <script src="./script.js"></script>
+  </body>
+</html>

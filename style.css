@@ -1,0 +1,361 @@
+html {
+  height: 100%;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+a, h1, h2, p {
+  color: #001122;
+  text-decoration: none;
+}
+
+p {
+  font-weight: 400;
+  color: #112200;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 72px;
+  max-width: 560px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+img {
+  border-radius: 16px;
+  box-shadow: 0 8px 16px -4px rgba(0,0,0,0.2);
+  display: block;
+  height: auto;
+  width: 420px;
+}
+
+.intro-1:not([hidden]),
+.intro-2:not([hidden]) {
+  background: white;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: fixed;
+}
+
+.continue,
+.start-gifting {
+  margin-left: 60px;
+  font-size: 24px;
+}
+
+.gifting {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #0f1627 0%, #203243 50%, #2c5364 100%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+@keyframes fade-out {
+  to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro-2,
+  .gifting {
+    animation: fade-in 450ms ease-out;
+  }
+
+  .fade-out {
+    animation: fade-out 300ms ease-in forwards;
+  }
+}
+
+.snowflake {
+  color: #fff;
+  font-size: 1em;
+  font-family: Arial, sans-serif;
+  text-shadow: 0 0 5px #000;
+}
+
+.snowflake,.snowflake .inner{animation-iteration-count:infinite;animation-play-state:running}@keyframes snowflakes-fall{0%{transform:translateY(0)}100%{transform:translateY(110vh)}}@keyframes snowflakes-shake{0%,100%{transform:translateX(0)}50%{transform:translateX(80px)}}.snowflake{position:fixed;top:-10%;z-index:9999;-webkit-user-select:none;user-select:none;cursor:default;pointer-events:none;animation-name:snowflakes-shake;animation-duration:3s;animation-timing-function:ease-in-out}.snowflake .inner{animation-duration:10s;animation-name:snowflakes-fall;animation-timing-function:linear}.snowflake:nth-of-type(0){left:1%;animation-delay:0s}.snowflake:nth-of-type(0) .inner{animation-delay:0s}.snowflake:first-of-type{left:10%;animation-delay:1s}.snowflake:first-of-type .inner,.snowflake:nth-of-type(8) .inner{animation-delay:1s}.snowflake:nth-of-type(2){left:20%;animation-delay:.5s}.snowflake:nth-of-type(2) .inner,.snowflake:nth-of-type(6) .inner{animation-delay:6s}.snowflake:nth-of-type(3){left:30%;animation-delay:2s}.snowflake:nth-of-type(11) .inner,.snowflake:nth-of-type(3) .inner{animation-delay:4s}.snowflake:nth-of-type(4){left:40%;animation-delay:2s}.snowflake:nth-of-type(10) .inner,.snowflake:nth-of-type(4) .inner{animation-delay:2s}.snowflake:nth-of-type(5){left:50%;animation-delay:3s}.snowflake:nth-of-type(5) .inner{animation-delay:8s}.snowflake:nth-of-type(6){left:60%;animation-delay:2s}.snowflake:nth-of-type(7){left:70%;animation-delay:1s}.snowflake:nth-of-type(7) .inner{animation-delay:2.5s}.snowflake:nth-of-type(8){left:80%;animation-delay:0s}.snowflake:nth-of-type(9){left:90%;animation-delay:1.5s}.snowflake:nth-of-type(9) .inner{animation-delay:3s}.snowflake:nth-of-type(10){left:25%;animation-delay:0s}.snowflake:nth-of-type(11){left:65%;animation-delay:2.5s}
+
+.christmas-tree-gradient {
+  background-image: linear-gradient(
+    135deg,
+    hsl(155deg 61% 27%) 0%,
+    hsl(154deg 66% 24%) 6%,
+    hsl(152deg 71% 22%) 12%,
+    hsl(151deg 76% 19%) 19%,
+    hsl(150deg 82% 17%) 26%,
+    hsl(149deg 86% 15%) 33%,
+    hsl(149deg 86% 14%) 40%,
+    hsl(149deg 85% 13%) 49%,
+    hsl(149deg 87% 12%) 59%,
+    hsl(149deg 86% 11%) 72%,
+    hsl(149deg 85% 10%) 100%
+  );
+}
+
+.snow-ground {
+  --snow-height: clamp(120px, 20vw, 320px);
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: var(--snow-height);
+  pointer-events: none;
+  user-select: none;
+}
+
+.snow-ground svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.branches {
+  border: solid 200px;
+  position: absolute;
+}
+
+.gifts {
+  bottom: 10rem;
+  display: flex;
+  flex-direction: row;
+  gap: 72px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+@keyframes tilt-shaking {
+  0% { transform: rotate(0deg) scale(1.025); }
+  25% { transform: rotate(2deg) scale(1.025); }
+  50% { transform: rotate(0eg) scale(1.025); }
+  75% { transform: rotate(-2deg) scale(1.025); }
+  100% { transform: rotate(0deg) scale(1.025); }
+}
+
+.gift {
+  --lid-height: 24px;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: #0c7bba;
+  border-radius: 4px;
+  cursor: pointer;
+  height: 140px;
+  position: relative;
+  width: 140px;
+  will-change: transform;
+}
+
+.gift:hover {
+  animation: tilt-shaking 0.2s ease-in-out infinite;
+}
+
+.gift:before {
+  background: inherit;
+  border-radius: inherit;
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.gift:after {
+  background: black;
+  border-radius: 50%;
+  content: "";
+  left: -20%;
+  height: 36px;
+  opacity: 0.075;
+  position: absolute;
+  top: 100%;
+  transform: translateY(-60%);
+  transition: all 0.2s ease-in-out;
+  width: 140%;
+  z-index: -1;
+}
+
+.gift-1 {
+  --ribbon-color: #59C3C3;
+  transform: rotate(-3deg);
+  margin-top: 24px;
+}
+
+.gift-2 {
+  --ribbon-color: #ff8a8a;
+  background: #ef3d3b;
+}
+
+.gift-3 {
+  --ribbon-color: #286b39;
+  background: #53b46d;
+  transform: rotate(4deg);
+  margin-top: 16px;
+}
+
+.gift-lid {
+  --lid-overwidth: 12px;
+  background: inherit;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px -1px rgba(0,0,0,0.2), 0 1px 2px rgba(0,0,0,0.1);
+  bottom: 100%;
+  height: var(--lid-height);
+  left: calc((var(--lid-overwidth) / 2) * -1);
+  position: absolute; 
+  transform: translate3d(0,100%,0);
+  width: calc(100% + var(--lid-overwidth));
+}
+
+.gift-1.opened .gift-lid {
+  transform: translate3d(-30vw, calc(100vh * -1), 0) rotate(-60deg);
+  transition: all 0.3s ease-in-out;
+}
+
+.gift-2.opened .gift-lid {
+  transform: translate3d(0, calc(100vh * -1), 0);
+  transition: all 0.3s ease-in-out;
+}
+
+.gift-3.opened .gift-lid {
+  transform: translate3d(30vw, calc(100vh * -1), 0) rotate(60deg);
+  transition: all 0.3s ease-in-out;
+}
+
+.bow {
+  --bow-size: 32px;
+  box-shadow: 0 0 4px -1px rgba(0,0,0,0.35);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  background: transparent;
+  width: calc(var(--bow-size) / 2);
+  height: var(--bow-size);
+  border-radius: 35% 80% 20% 80%;
+  border: calc(var(--bow-size) / 4) solid var(--ribbon-color);
+  transform: rotate(-20deg) translate3d(-110%,-10%,0);
+}
+
+.bow:after {
+  position: absolute;
+  top: 25%;
+  left: 135%;
+  background: transparent;
+  width: calc((var(--bow-size) / 2) * .8);
+  height: calc(var(--bow-size) * .8);
+  border-radius: inherit;
+  border: inherit;
+  transform: rotate(80deg);
+  content: '';
+}
+
+.ribbon {
+  --ribbon-size: 24px;
+  background: var(--ribbon-color);
+  box-shadow: 0 0 4px -1px rgba(0,0,0,0.35);
+  position: absolute;
+}
+
+.ribbon-x {
+  left: 0;
+  top: 50%;
+  height: var(--ribbon-size);
+  transform: translateY(-50%);
+  width: 100%;
+}
+
+.ribbon-y,
+.ribbon-lid {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: var(--ribbon-size);
+}
+
+.ribbon-y {
+  height: calc(100% - calc(var(--lid-height) * .8));
+}
+
+.ribbon-lid:after {
+  background: inherit;
+  content: "";
+  width: 100%;
+}
+
+.modals dialog {
+  width: min(468px, 90vw);
+  max-height: 90vh;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  color: #001122;
+  background: white;
+}
+
+.modals dialog::backdrop {
+  background: rgba(0,0,0,0.65);
+}
+
+.modals form {
+  padding: 40px 36px 36px;
+}
+
+.gift-modal p {
+  margin-top: 0;
+}
+
+.modals img {
+  max-width: 100%;
+}
+
+.close-modal {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.close-modal:hover {
+  background: #e7eff9;
+}
+
+.outro h2 {
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.outro p {
+  line-height: 1.5;
+}
+
+.outro form > div {
+  color: #286b39;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gift-modal[open],
+  .gift-modal[open]::backdrop {
+    animation: fade-in 300ms ease-in-out 300ms backwards;
+  }
+
+  .outro[open] {
+    animation: fade-in 300ms ease-out;
+  }
+}
